@@ -1,0 +1,9 @@
+Designing and maintaining automation frameworks (Selenium, Playwright, Appium, Robot Framework)
+API testing using Postman and Swagger
+Test automation using Python and Java
+CI/CD integration with Jenkins and version control using Git/GitHub
+Performing functional, regression, integration, and end-to-end testing
+Load testing using Apache JMeter
+Working in Agile/Scrum environments with JIRA for defect tracking
+Database validation using MySQL and PostgreSQL
+Leveraging AI tools (Cursor, GitHub Copilot, Claude) for automation scripting

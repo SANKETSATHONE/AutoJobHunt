@@ -1,0 +1,22 @@
+JOBS = [
+    {"company": "SUESYS", "title": "QA Engineer", "location": "Pune", "email": "careers@suesys.com"},
+    {"company": "Tripstack", "title": "QA Engineer (SOAP UI/Ready API)", "location": "Pune", "email": "pradnya.sassane@tripstack.com"},
+    {"company": "Screative Soft", "title": "Automation Testing Engineer", "location": "Hybrid", "email": "yamuna.k@screativesoft.com"},
+    {"company": "Shell Infotech", "title": "SDET/Automation Testing", "location": "Hybrid", "email": "akhilesh@shellinfotech.com"},
+    {"company": "Infosys", "title": "Tosca Automation Testing", "location": "Pune", "email": "Ravikant.kendre@infosys.com"},
+    {"company": "Birlasoft", "title": "QA Automation Engineer", "location": "Pune", "email": "careers@birlasoft.com"},
+    {"company": "Xoriant", "title": "QA Automation Engineer", "location": "Pune", "email": "careers@xoriant.com"},
+    {"company": "Accenture", "title": "QA Automation Engineer", "location": "Pune", "email": "campus.recruitment@accenture.com"},
+    {"company": "Capgemini", "title": "QA Automation Engineer", "location": "Pune", "email": "amrita.nyati@capgemini.com"},
+    {"company": "Tech Mahindra", "title": "Test Automation Engineer", "location": "Pune", "email": "sy0051537@techmahindra.com"},
+    {"company": "Wipro", "title": "SDET/QA Automation", "location": "Pune", "email": "careers.wipro2010@gmail.com"},
+    {"company": "Mindtech India", "title": "QA Automation Engineer", "location": "Pune", "email": "jobs@mindtechindia.com"},
+    {"company": "Palindrome Software", "title": "QA Automation Tester", "location": "Pune", "email": "careers@palindromesoftware.com"},
+    {"company": "Quinnox", "title": "SDET Engineer", "location": "Pune", "email": "freshers@quinnox.com"},
+    {"company": "Persistent Systems", "title": "QA Automation Engineer", "location": "Pune", "email": "jobs@persistentsystems.com"},
+    {"company": "Zenqa", "title": "QA Automation Tester", "location": "Remote", "email": "jobs@zenqa.com"},
+    {"company": "Oracle", "title": "SDET/Test Automation", "location": "Pune", "email": "laxmi.anand@oracle.com"},
+    {"company": "Siemens", "title": "Quality Engineer", "location": "Pune", "email": "career.scs@siemens.com"},
+    {"company": "Honeywell", "title": "QA Automation Engineer", "location": "Pune", "email": "kavitha.ramane@honeywell.com"},
+    {"company": "GE", "title": "Test Automation Engineer", "location": "Pune", "email": "smita.kandiraju@ge.com"}
+]
